@@ -1,0 +1,25 @@
+.ad-container {
+  width: 1100px;
+  height: 430px;
+  box-shadow: 0 0 10px black;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 20px;
+}
+.ad-container > div:nth-child(1) {
+  background-color: gold;
+  grid-column: 1/4;
+  grid-row: 1/5;
+}
+.ad-container > div:nth-child(2) {
+  background-color: blueviolet;
+  grid-column: 4/6;
+  grid-row: 3/5;
+}
+.ad-container > div:nth-child(3) {
+  background-color: greenyellow;
+  grid-column: 4/6;
+  grid-row: 1/3;
+}
